@@ -6,8 +6,9 @@
 
 <p align="center">
   <a href="https://prism-gui.github.io/PRISM/">Try it in your browser</a> ·
-  <a href="https://prism-gui.readthedocs.io/en/latest/">Read the manual</a> ·
-  <a href="https://github.com/PRISM-GUI/candide/releases">Download Candide</a>
+  <a href="https://prism-gui.readthedocs.io/en/latest/">Read PRISM's manual</a> ·
+  <a href="https://github.com/PRISM-GUI/candide/releases">Download Candide</a> ·
+  <a href="https://candide.readthedocs.io">Read Candide's manual</a>
 </p>
 
 **[PRISM](https://github.com/PRISM-GUI/PRISM)** is a GUI framework written from scratch in C++26, with a Python package. It draws on
